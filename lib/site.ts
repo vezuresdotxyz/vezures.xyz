@@ -40,8 +40,8 @@ export const site = {
     {
       name: "Chottu",
       accent: "oklch(0.74 0.18 350)",
-      href: "https://chottu.tinyhumans.ai/",
-      domain: "chottu.tinyhumans.ai",
+      href: "https://chottu.family/",
+      domain: "chottu.family",
       description: "A helper that lives in your chats and gets things done for you.",
       tags: ["AI", "Assistant"],
     },
